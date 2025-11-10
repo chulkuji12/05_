@@ -1,0 +1,157 @@
+body {
+  margin: 0;
+  
+  
+  background: white;
+  font-family: Arial, sans-serif;
+  
+}
+
+.youtube-header {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  gap: 14px; 
+  
+  
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.youtube-logo {
+  display: flex;
+  align-items: center;
+  border: none;
+  background: none;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.youtube-logo i {
+  color: #ff0000; 
+  font-size: 28px;
+  margin-right: 5px;
+}
+
+.youtube-logo span {
+  color: #000;
+}
+
+.youtube-logo sup {
+  font-size: 10px;
+  margin-left: 2px;
+}
+
+
+
+.header-mid {
+  display: flex;
+  align-items: center;
+  margin-left: auto; 
+  margin-right: auto;
+  gap: 8px; 
+}
+
+
+
+.search-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 5px 10px;
+  width: 700px;
+ position: relative;
+ height: 30px
+
+ 
+}
+.search-btn {
+  order: -1;
+  border:none;
+  background: white;
+  margin-left: 8px;
+}
+
+.search-btn2{
+  order:3;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 40px;
+  border: none;
+  cursor: pointer;
+  position: absolute;
+  border-radius: 0 50% 50% 0;
+
+}
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.keyboard{
+  order: 2;
+  border: none;
+  background: none;
+  cursor: pointer;
+  
+  margin-left: auto;
+}
+
+.voice-btn{
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+
+  border: none;
+
+
+}
+
+.header-right {
+  display: flex;
+  align-items: right;
+  gap: 20px;      
+  
+  
+}
+.youtube-create{
+  font-weight: bold;
+  border-radius:10px;
+  border: none;
+}
+
+.youtube-alert{
+  border:none;
+  background:white;
+}
+
+.persoanl{
+  border:none;
+  width: 35px;              
+  height: 35px;            
+  border-radius: 50%;
+}
+
+.image1 {
+  margin-left: 70px;      
+  margin-top: 10px;       
+  padding: 0;              
+  border: none;            
+  background: none;        
+  cursor: pointer;
+}
+
+.image1 img {
+  width: 48px;            
+  height: 48px;
+  display: block;         
+  border-radius: 50%;

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10_연습문제1</title>
+</head>
+<body>
+   아이디 : <input type="text" size="15" 
+    ><br><br>
+
+  전화번호 : <input type="tel" ><br><br>
+
+  E-mail: <input type="email"> <br><br>
+
+<form>
+<form>
+  피자선택 :
+  <select name="피자선택">
+    <option value="" selected disabled>피자를 선택하세요</option>
+    <option>선택1</option>
+    <option>선택2</option>
+  </select>
+</form>
+
+<form>
+  <fieldset>
+    <legend>피자 사이즈</legend>
+<input type="radio" name="size" id="Small">
+    <label for="Small">Small</label>
+  <br><br>
+
+  <input type="radio" name="size" id="Medium">
+  <label for="Medium">Medium</label>
+  <br><br>
+
+   <input type="radio" name="size" id="Large">
+  <label for="Large">Large</label>
+  <br><br>
+
+  </fieldset>
+</form>
+
+<br>
+
+
+<form>
+<fieldset>
+<legend>토핑 선택</legend>
+<label>
+  <input type="checkbox" name="ingredient" id="bacon">
+  베이컨
+</label><br><br>
+
+<label>
+  
+  <input type="checkbox" name="ingredient" id="cheese">
+치즈
+</label><br><br>
+
+<label>
+  <input type="checkbox" name="ingredient" id="onion">
+  양파
+</label><br><br>
+
+<label>
+  <input type="checkbox" name="ingredient" id="mushroom">
+  버섯
+</label><br><br>
+
+
+
+</fieldset>
+
+</form>
+
+<br>
+
+희망배송시간 : <input type="time"> <br>
+<br><br>
+배송시 요청사항:  <textarea rows="3" cols="20"
+    
+    
+  ></textarea>    
+
+<br>
+<br>
+
+ <button type="button" id="btn">주문하기</button>
+
+   <script>
+    // 자바스크립트 영역
+    
+    document.getElementById("btn")
+    .addEventListener("click", function() {
+      alert("주문이 되었습니다");
+    });
+  </script>
+
+
+
+  
+
+    
+</body>
+</html>
